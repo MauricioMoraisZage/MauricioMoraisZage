@@ -22,6 +22,9 @@
   <a href="https://zage-core.vercel.app/">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
+  <a href="https://zagetec-solutions.vercel.app/#inicio">
+    <img alt="Services Freelancer" src="https://img.shields.io/badge/Services%20Freelancer-12B8A6?style=for-the-badge&logo=freelancer&logoColor=white">
+  </a>
 </p>
 
 ---

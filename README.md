@@ -1,16 +1,17 @@
 <h1 align="center">Mauricio Morais Zage</h1>
 
 <p align="center">
-  <strong>Software Engineer focused on Backend Development, Data Systems and reliable application infrastructure.</strong>
+      <strong>Software Engineer | Web Developer | Backend Developer</strong>
 </p>
 
 <p align="center">
-  I build structured, maintainable and practical backend software using
-  <strong>Node.js, TypeScript, Express, PostgreSQL, Prisma and Docker</strong>.
-  I completed the Common Core at <strong>42 Luanda, a campus of the Global 42 Network</strong>,
-  an international peer-to-peer and project-based software engineering ecosystem.
-  I currently work as a <strong>Backend Developer at Jonsero</strong>,
-  contributing to the development of I’m Here, a platform that connects clients with professionals and companies according to their service needs.
+I am a Software Engineer and Web Developer focused on building practical, reliable and scalable software solutions, including web applications, backend systems, APIs and data-driven platforms.
+
+I currently work as a Backend Developer at Jonsero, contributing to the development of I'm Here, a platform that connects clients with professionals and businesses.
+
+Alongside my professional work, I am building and expanding ZageTec Solutions, my own technology brand, focused on software development, digital solutions and independent products.
+
+I believe in continuous learning, solving real-world problems and turning ideas into useful technology.
 </p>
 <p align="center">
   <a href="mailto:mauriciomoraiszage@gmail.com">
@@ -23,7 +24,7 @@
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
   <a href="https://zagetec.vercel.app/#inicio">
-    <img alt="Services Freelancer" src="https://img.shields.io/badge/Services%20Freelancer-12B8A6?style=for-the-badge&logo=freelancer&logoColor=white">
+    <img alt="ZageTec Solutions" src="https://img.shields.io/badge/Services%20Freelancer-12B8A6?style=for-the-badge&logo=freelancer&logoColor=white">
   </a>
 </p>
 

@@ -46,7 +46,7 @@ I believe in continuous learning, solving real-world problems and turning ideas 
 </div>
 <br>
 
-**Node.js · TypeScript · JavaScript · Express · REST APIs · JWT · RBAC · Validation · Error Handling**
+**Node.js · TypeScript · JavaScript · Express.js · REST APIs · JWT Authentication · Role-Based Access Control (RBAC) · Input Validation · Error Handling**
 
 ### Databases & Data Systems
 <div>
@@ -58,7 +58,7 @@ I believe in continuous learning, solving real-world problems and turning ideas 
 </div>
 <br>
 
-**PostgreSQL · MySQL · SQLite · Prisma ORM · Supabase · SQL · Relational Modelling · Migrations · Seeds · Data Validation**
+**PostgreSQL · MySQL · SQLite · Prisma ORM · Supabase · SQL · Relational Database Design · Migrations · Database Seeding · Data Validation**
 
 ### Infrastructure & Workflow
 <div>
@@ -71,31 +71,50 @@ I believe in continuous learning, solving real-world problems and turning ideas 
 </div>
 <br>
 
-**Docker · Docker Compose · Linux/Ubuntu · Git · GitHub · VS Code · Postman · Swagger · Makefile · Technical Documentation**
+**Docker · Docker Compose · Linux · Ubuntu · Git · GitHub · VS Code · Postman · Swagger / OpenAPI · Makefile · Technical Documentation**
 
 ---
 
 ## Professional Experience
 
-### Backend Developer — Jonsero  
+### Backend Developer — Jonsero
+
 **Luanda, Angola · Remote | May 2026 – Present**
 
-Contribute to the backend development of **I’m Here**, a platform that connects clients with professionals and companies according to their service needs.
-My work includes API development, database integration, backend business logic, data validation, debugging, reliability improvements and integration with frontend functionality.
-I also contribute to the evolution of production-oriented backend features and the technical structure required to support the platform as it grows.
-**Product:** [I’m Here — Live Platform](https://imhere-web.iamheremarke.workers.dev/)
+Working on the backend development of **I'm Here**, a platform that connects clients with professionals and companies.
+
+Responsibilities and contributions include:
+- Developing and maintaining backend functionality and REST API endpoints.
+- Integrating application logic with relational databases.
+- Implementing data validation, business rules and backend services.
+- Debugging issues and improving application reliability.
+- Supporting frontend integration through API development.
+- Contributing to the evolution and maintenance of the platform's backend architecture.
+**Product:** [I'm Here — Live Platform](https://imhere-web.iamheremarke.workers.dev/)
 
 ---
 
-## Freelance Software Engineering Experience
+## Independent & Entrepreneurial Experience
 
-### Freelance Software Engineer & Technical Support  
-**Luanda, Angola · Remote / Hybrid | 2021 – Present**
+### Founder & Software Developer — ZageTec Solutions
 
-Since 2021, I have provided freelance software development and technical support for students, individual clients and small projects.
-My work has included debugging, project structure, database modelling, feature implementation, code organisation, technical explanations, documentation and deployment preparation.
-Over time, my freelance work evolved from projects involving C, C++ and Java towards backend development, databases, REST APIs, Node.js and TypeScript.
-I am currently focused on international freelance work in backend development, database support, data systems, technical support and backend-oriented automation.
+**Luanda, Angola · Independent / Remote | 2021 – Present**
+
+Building and developing **[ZageTec Solutions](https://zagetec.vercel.app/)**, an independent technology brand focused on software development, digital solutions and technical services.
+
+This work builds on my freelance experience, through which I have provided software development and technical support to individual clients, students and independent projects.
+
+Key areas of experience include:
+
+- Developing software solutions and implementing project features based on client requirements.
+- Providing technical support, troubleshooting and guidance.
+- Designing application structures and relational databases.
+- Developing backend functionality and REST APIs.
+- Organising code, documenting solutions and preparing projects for deployment.
+- Working with technologies including C, C++, Java, Node.js, JavaScript, TypeScript and relational databases.
+- Managing client projects and maintaining professional relationships throughout the delivery process.
+
+ZageTec Solutions represents the evolution of my independent work into a technology brand, bringing together previous client experience, ongoing development and future digital products.
 
 ---
 
@@ -150,19 +169,19 @@ The public release also includes a SHA-256 checksum for file verification.
 
 ---
 
-## Open Source
-I am actively building practical open-source contribution experience with a focus on backend development, Node.js, Fastify, TypeScript, documentation, testing practices and collaborative software engineering workflows.
+## Open Source Contributions
+I am building my open-source contribution experience with a focus on backend development, Node.js, Fastify and TypeScript.
 
-### Current Focus — Fastify Ecosystem
-I am studying and contributing to the Fastify ecosystem to improve my understanding of backend framework architecture, API design, request lifecycle, application hooks, plugin-based systems, TypeScript patterns, automated testing and open-source review workflows.
-My current open-source work includes reading contribution guidelines, running projects locally, studying existing issues and documentation, submitting focused pull requests and documenting the lessons learned throughout the process.
+Through the Fastify ecosystem, I have been exploring backend framework architecture, API design, application hooks, plugin systems, TypeScript patterns, automated testing and collaborative development workflows.
 
-### Current Pull Requests
-- [fastify/fastify — docs: clarify application hooks instance context](https://github.com/fastify/fastify/pull/6841)
-- [fastify/fastify-plugin — docs: clarify async and callback plugin styles](https://github.com/fastify/fastify-plugin/pull/297)
+My contributions include documentation improvements and focused pull requests, alongside continued exploration of the codebase and contribution guidelines.
+
+### Pull Requests
+- [fastify/fastify — Clarify application hooks instance context](https://github.com/fastify/fastify/pull/6841)
+- [fastify/fastify-plugin — Clarify async and callback plugin styles](https://github.com/fastify/fastify-plugin/pull/297)
 
 ### Open Source Journey
-I document my preparation, study notes, contribution workflow, submitted pull requests and lessons learned in: [Open Source Journey](https://github.com/MauricioMoraisZage/open-source-journey)
+I document my preparation, technical notes, contribution workflow, submitted pull requests and lessons learned in [Open Source Journey](https://github.com/MauricioMoraisZage/open-source-journey).
 
 ---
 

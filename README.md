@@ -14,18 +14,10 @@ Alongside my professional work, I am building and expanding ZageTec Solutions, m
 I believe in continuous learning, solving real-world problems and turning ideas into useful technology.
 </p>
 <p align="center">
-  <a href="mailto:mauriciomoraiszage@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/mauricio-morais-zage-a09b31224/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://zage-core.vercel.app/">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
-  <a href="https://zagetec.vercel.app/#inicio">
-    <img alt="ZageTec Solutions" src="https://img.shields.io/badge/Services%20Freelancer-12B8A6?style=for-the-badge&logo=freelancer&logoColor=white">
-  </a>
+  <a href="mailto:mauriciomoraiszage@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/mauricio-morais-zage-a09b31224/">LinkedIn</a> ·
+  <a href="https://zage-core.vercel.app/">Portfolio</a> ·
+  <a href="https://zagetec.vercel.app/#inicio">ZageTec Solutions</a>
 </p>
 
 ---

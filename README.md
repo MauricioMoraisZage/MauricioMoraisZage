@@ -23,16 +23,15 @@ I believe in continuous learning, solving real-world problems and turning ideas 
 ---
 
 ## About Me
-- Software Engineer and Backend Developer focused on REST APIs, relational databases, backend systems and containerised applications.
-- Currently working as a **Backend Developer at Jonsero**, contributing to backend development for the I’m Here platform.
-- Main stack: Node.js, TypeScript, Express, PostgreSQL, Prisma, Docker, Git and Linux-based development tools.
-- Practical experience with relational database modelling, migrations, authentication, access control, validation, error handling, API documentation and production-oriented backend development.
-- Since **2021**, I have provided freelance software development and technical support for students, individual clients and small projects.
-- Joined **42 Luanda in November 2023** and completed the Common Core in 2026 as part of the Global 42 Network.
-- Through 42, I developed practical foundations in C, C++, algorithms, Unix/Linux, networking, memory management, debugging, Docker and collaborative software development.
-- Completed the fifth academic year of Computer Engineering; final thesis in progress, with defence expected in 2027.
-- Building practical open-source contribution experience in the Fastify ecosystem through documentation-focused pull requests, contribution workflow study and technical notes.
-- Open to remote and international Software Engineering, Backend Development and Database Support opportunities.
+
+- Software Engineer and Web Developer with a strong focus on backend engineering, web applications, REST APIs and database systems.
+- Currently working as a **Backend Developer at Jonsero**, contributing to the development of the **I'm Here** platform.
+- Building and expanding **ZageTec Solutions**, my own technology brand focused on software development and digital solutions.
+- Experienced in developing backend functionality, designing relational databases, implementing authentication and access control, building APIs and integrating application components.
+- Providing freelance software development and technical support since **2021**, working with individual clients, students and independent projects.
+- Completed the **42 Luanda Common Core in 2026**, having joined the programme in November 2023 as part of the Global 42 Network.
+- Currently completing the final thesis in Computer Engineering, after completing the fifth academic year. Expected defence: **2027**.
+- Developing open-source experience through contributions to the Fastify ecosystem, including documentation improvements and collaborative contribution workflows.
 
 ---
 

@@ -16,7 +16,7 @@ I believe in continuous learning, solving real-world problems and turning ideas 
 <p align="center">
   <a href="mailto:mauriciomoraiszage@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/mauricio-morais-zage-a09b31224/">LinkedIn</a> ·
-  <a href="https://zage-core.vercel.app/">Portfolio</a> ·
+  <a href="https://mauriciozage.vercel.app/">Portfolio</a> ·
   <a href="https://zagetec.vercel.app/#inicio">ZageTec Solutions</a>
 </p>
 

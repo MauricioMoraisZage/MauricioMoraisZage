@@ -121,7 +121,7 @@ ZageTec Solutions represents the evolution of my independent work into a technol
 ## Selected Backend & Systems Work
 The projects below are selected examples of private, academic, collaborative and independently developed technical work. Public demos and releases are included where available.
 
-### SGE-USR — Road Safety Unit Personnel Management System  
+### SGE-USR — Personnel Management System  
 **Software Engineer / Backend Developer | Node.js, TypeScript, Express, Prisma, PostgreSQL, Docker, JWT**
 
 Designed and developed backend modules for a private institutional personnel management system, including relational database modelling, REST APIs, JWT authentication, role-based access control, database migrations and features for personnel management, organisational units, attendance, leave management and auditing.
